@@ -1,9 +1,11 @@
 (function () {
 	const buttonIcons = {
-		"Paper": "fas fa-file-alt",
+		"Paper": "fas fa-file-pdf",
+		"arXiv": "ai ai-arxiv",
 		"Extended Abstract": "fas fa-file-alt",
 		"Report": "fas fa-file-alt",
 		"Project Page": "fas fa-globe",
+		"Project": "fas fa-globe",
 		"Website": "fas fa-globe",
 		"Code": "fab fa-github",
 		"Slides": "fas fa-file-powerpoint",
